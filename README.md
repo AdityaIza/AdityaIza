@@ -1,22 +1,6 @@
-<div align="center">
+[![Typing SVG](https://readme-typing-svg.demolab.com/?lines=Welcome+to+my+Home!;Dota+offlaner+who+retired+early)](https://git.io/typing-svg)
 
-<a href="https://adityaiza.vercel.app">
-  <img src="https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&weight=500&size=22&duration=3200&pause=1100&color=EB7352&center=true&vCenter=true&width=640&lines=Hey%2C+I%27m+Aditya+Iza.;Building+web%2C+mobile+%26+AI+workflows.;Road+%26+trail+runner.+Cat+dad+to+Koko.;Former+Dota+offlaner%2C+retired+early." alt="Aditya Iza Nurrahman intro" />
-</a>
-
-<p>
-  Software engineer in Jakarta building web apps, mobile tools, and AI workflows at <strong>Telkomsel Smart Office</strong> (ex-<strong>PT KCIC / Whoosh</strong>).<br />
-  Most of my day-job code lives in private repos, so this corner is for side builds, experiments, and things I'm curious about.
-</p>
-
-<p>
-  <a href="https://adityaiza.vercel.app"><strong>Portfolio &amp; Photos</strong></a> &nbsp;·&nbsp;
-  <a href="https://adityaiza.vercel.app/CV_Aditya_Iza_Nurrahman.pdf"><strong>CV (PDF)</strong></a> &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/adityaiza"><strong>LinkedIn</strong></a> &nbsp;·&nbsp;
-  <a href="https://www.instagram.com/adityaizaa"><strong>Instagram</strong></a>
-</p>
-
-</div>
+[Portfolio & Photos](https://adityaiza.vercel.app) · [CV (PDF)](https://adityaiza.vercel.app/CV_Aditya_Iza_Nurrahman.pdf) · [LinkedIn](https://www.linkedin.com/in/adityaiza) · [Instagram](https://www.instagram.com/adityaizaa)
 
 ---
 
@@ -38,3 +22,14 @@
   </picture>
 </div>
 
+---
+
+### Contributions
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=AdityaIza&background=0d1117&border=30363d&stroke=30363d&ring=39d353&fire=39d353&currStreakNum=e6edf3&sideNums=e6edf3&currStreakLabel=39d353&sideLabels=8b949e&dates=8b949e" />
+    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=AdityaIza&background=ffffff&border=d0d7de&stroke=d0d7de&ring=2da44e&fire=2da44e&currStreakNum=1f2328&sideNums=1f2328&currStreakLabel=2da44e&sideLabels=656d76&dates=656d76" />
+    <img src="https://streak-stats.demolab.com/?user=AdityaIza&background=0d1117&border=30363d&stroke=30363d&ring=39d353&fire=39d353&currStreakNum=e6edf3&sideNums=e6edf3&currStreakLabel=39d353&sideLabels=8b949e&dates=8b949e" alt="AdityaIza GitHub contribution streak and total contributions" />
+  </picture>
+</div>
