@@ -34,4 +34,4 @@ Forward Deployed Software Engineer based in Jakarta, Indonesia. I build full-sta
 
 Morning road runs along the Universitas Indonesia forest route, weekend trail races, offline trips to Baduy Dalam, and hanging out with my white cat Koko. Former Dota offlaner who retired early to ship production code.
 
-Explore the full dossier, photos, and latest CV at **[adityaiza.vercel.app](https://adityaiza.vercel.app)**.
+View the full portfolio, photos, and latest CV at **[adityaiza.vercel.app](https://adityaiza.vercel.app)**.
