@@ -38,14 +38,3 @@
   </picture>
 </div>
 
----
-
-### Commit Pulse
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=AdityaIza&bg_color=0d1117&color=c9d1d9&line=eb7352&point=f2efe9&area=true&hide_border=true&custom_title=Recent+Activity" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=AdityaIza&bg_color=ffffff&color=24292f&line=b5381a&point=161513&area=true&hide_border=true&custom_title=Recent+Activity" />
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=AdityaIza&bg_color=0d1117&color=c9d1d9&line=eb7352&point=f2efe9&area=true&hide_border=true&custom_title=Recent+Activity" alt="AdityaIza GitHub activity graph" />
-  </picture>
-</div>
