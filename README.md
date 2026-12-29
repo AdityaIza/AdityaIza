@@ -32,10 +32,4 @@
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AdityaIza/AdityaIza/output/github-contribution-grid-snake.svg" />
     <img src="https://raw.githubusercontent.com/AdityaIza/AdityaIza/output/github-contribution-grid-snake-dark.svg" alt="AdityaIza animated GitHub contribution graph" />
   </picture>
-  <br />
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=AdityaIza&background=0d1117&border=30363d&stroke=30363d&ring=39d353&fire=39d353&currStreakNum=e6edf3&sideNums=e6edf3&currStreakLabel=39d353&sideLabels=8b949e&dates=8b949e" />
-    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=AdityaIza&background=ffffff&border=d0d7de&stroke=d0d7de&ring=2da44e&fire=2da44e&currStreakNum=1f2328&sideNums=1f2328&currStreakLabel=2da44e&sideLabels=656d76&dates=656d76" />
-    <img src="https://streak-stats.demolab.com/?user=AdityaIza&background=0d1117&border=30363d&stroke=30363d&ring=39d353&fire=39d353&currStreakNum=e6edf3&sideNums=e6edf3&currStreakLabel=39d353&sideLabels=8b949e&dates=8b949e" alt="AdityaIza GitHub contribution streak and total contributions" />
-  </picture>
 </div>
