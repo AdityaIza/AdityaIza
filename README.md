@@ -1,37 +1,51 @@
-### Hi, I'm Aditya Iza Nurrahman
+<div align="center">
 
-Forward Deployed Software Engineer based in Jakarta, Indonesia. I build full-stack web applications, mobile apps, internal enterprise systems, and AI agent workflows for **Telkomsel** (via PT Infomedia Nusantara) and previously **PT Kereta Cepat Indonesia China (KCIC)**.
+<a href="https://adityaiza.vercel.app">
+  <img src="https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&weight=500&size=22&duration=3200&pause=1100&color=EB7352&center=true&vCenter=true&width=640&lines=Hey%2C+I%27m+Aditya+Iza.;Building+web%2C+mobile+%26+AI+workflows.;Road+%26+trail+runner.+Cat+dad+to+Koko.;Former+Dota+offlaner%2C+retired+early." alt="Aditya Iza Nurrahman intro" />
+</a>
 
-[Portfolio Website](https://adityaiza.vercel.app) · [Download CV (PDF)](https://adityaiza.vercel.app/CV_Aditya_Iza_Nurrahman.pdf) · [LinkedIn](https://www.linkedin.com/in/adityaiza) · [Instagram](https://www.instagram.com/adityaizaa) · [Email](mailto:adityaiza56@gmail.com)
+<p>
+  Software engineer in Jakarta building web apps, mobile tools, and AI workflows at <strong>Telkomsel Smart Office</strong> (ex-<strong>PT KCIC / Whoosh</strong>).<br />
+  Most of my day-job code lives in private repos, so this corner is for side builds, experiments, and things I'm curious about.
+</p>
 
----
+<p>
+  <a href="https://adityaiza.vercel.app"><strong>Portfolio &amp; Photos</strong></a> &nbsp;·&nbsp;
+  <a href="https://adityaiza.vercel.app/CV_Aditya_Iza_Nurrahman.pdf"><strong>CV (PDF)</strong></a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/adityaiza"><strong>LinkedIn</strong></a> &nbsp;·&nbsp;
+  <a href="https://www.instagram.com/adityaizaa"><strong>Instagram</strong></a>
+</p>
 
-#### Selected Work
-
-| System / Project | Scope & Impact | Core Stack |
-| :--- | :--- | :--- |
-| **National GraPARI Operational Platform**<br><sub>Telkomsel Smart Office (via PT Infomedia Nusantara)</sub> | Rebuilt an 8-module national compliance & operations platform supporting 480+ GraPARI outlets across all 4 Indonesian regions, 60 routes, bulk CSV/Excel pipelines, maker-checker approvals, and 26 automated pytest suites. | `Python` `Flask` `PostgreSQL` `Docker` `Pytest` |
-| **Centralized BRD & LLM Review Platform**<br><sub>Telkomsel Smart Office (via PT Infomedia Nusantara)</sub> | Department-wide platform centralizing 50+ BRD initiatives with 41 REST APIs, 5-role RBAC, 10-stage Kanban tracking, Gemini/Claude API document chat, Recharts dashboards, and Word/PDF export. | `Next.js` `Bun` `ElysiaJS` `Prisma` `PostgreSQL` |
-| **On-Prem AI Agent Workflows & QA**<br><sub>Telkomsel Smart Office</sub> | Orchestrating operational data-extraction workflows on an internal on-premises AI agent engine, validating 9+ SQL reporting pipelines, and running 89-case multi-role UAT suites. | `AI Agents` `Gemini/Claude API` `SQL` `QA/UAT` |
-| **Frequent Woosh Card (FWC) & KPI System**<br><sub>PT KCIC (Whoosh High-Speed Rail)</sub> | Shipped FWC live across all 4 Whoosh stations (~80% manual reduction, promoted on-train & Instagram) and a company-wide KPI system live for 2,000+ employees. Top Communication Award recipient. | `Next.js` `Bun` `ElysiaJS` `Microservices` `Docker` |
-| **KAWA (Kredit Aktivitas Mahasiswa)**<br><sub>Pamulang University</sub> | Flutter mobile conduct-reporting app with CCTV facial recognition. Secured IDR 150M incubation funding and official DJKI computer program copyright registration. | `Flutter` `Dart` `Firebase` `REST API` |
-| **PanganKita Capstone**<br><sub>Bangkit Academy (Google, GoTo & Traveloka)</sub> | Android app connecting Indonesian farmers directly to consumers, pairing an ML food classification model with a Google Cloud backend. | `Kotlin` `Android` `TensorFlow Lite` `GCP` |
-
-*(Enterprise systems built for Telkomsel and KCIC live in private internal repositories under NDA; most activity here shows up in the contribution graph below.)*
-
----
-
-#### Tech Stack
-
-- **Web & APIs:** `Next.js` `React` `TypeScript` `Vue` `Nuxt` `Tailwind CSS` `Bun` `ElysiaJS` `Node.js` `Python` `Flask`
-- **Mobile:** `Flutter` `Dart` `Kotlin` `React Native` `Android SDK`
-- **Data & AI:** `PostgreSQL` `MySQL` `Prisma ORM` `SQL` `Gemini API` `Claude API` `AI Agent Orchestration` `Recharts`
-- **QA & Delivery:** `Docker` `Microservices` `Pytest` `QA/UAT` `Cloudflare` `Firebase` `Git` `Jira`
+</div>
 
 ---
 
-#### Outside the Editor
+### Right Now
 
-Morning road runs along the Universitas Indonesia forest route, weekend trail races, offline trips to Baduy Dalam, and hanging out with my white cat Koko. Former Dota offlaner who retired early to ship production code.
+- **Building** internal full-stack platforms, SQL reporting pipelines, and on-prem AI agent workflows
+- **Tinkering with** autonomous AI agents and workflow automation
+- **Off-screen** chasing morning light on UI forest runs, weekend trail races, offline Baduy trips, and supervising my white cat Koko
 
-View the full portfolio, photos, and latest CV at **[adityaiza.vercel.app](https://adityaiza.vercel.app)**.
+---
+
+### Stack I Reach For
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nextjs,ts,react,tailwind,bun,nodejs,py,flask,postgres,prisma,flutter,kotlin,docker,firebase,gcp,git&perline=8&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=nextjs,ts,react,tailwind,bun,nodejs,py,flask,postgres,prisma,flutter,kotlin,docker,firebase,gcp,git&perline=8&theme=light" />
+    <img src="https://skillicons.dev/icons?i=nextjs,ts,react,tailwind,bun,nodejs,py,flask,postgres,prisma,flutter,kotlin,docker,firebase,gcp,git&perline=8&theme=dark" alt="Next.js, TypeScript, React, Tailwind CSS, Bun, Node.js, Python, Flask, PostgreSQL, Prisma, Flutter, Kotlin, Docker, Firebase, Google Cloud, Git" />
+  </picture>
+</div>
+
+---
+
+### Commit Pulse
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=AdityaIza&bg_color=0d1117&color=c9d1d9&line=eb7352&point=f2efe9&area=true&hide_border=true&custom_title=Recent+Activity" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=AdityaIza&bg_color=ffffff&color=24292f&line=b5381a&point=161513&area=true&hide_border=true&custom_title=Recent+Activity" />
+    <img src="https://github-readme-activity-graph.vercel.app/graph?username=AdityaIza&bg_color=0d1117&color=c9d1d9&line=eb7352&point=f2efe9&area=true&hide_border=true&custom_title=Recent+Activity" alt="AdityaIza GitHub activity graph" />
+  </picture>
+</div>
